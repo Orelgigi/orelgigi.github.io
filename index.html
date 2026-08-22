@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>אוראל גיגי — עמוד אישי</title>
+<meta name="description" content="עמוד אישי של אוראל גיגי, בוגר מדעי המחשב עם רקע באלקטרוניקה, מתמחה בכיוון מערכות משובצות (Embedded).">
+<style>
+  :root {
+    --bg: #eef2f6;
+    --surface: #ffffff;
+    --heading: #14304a;
+    --text: #2b3a48;
+    --muted: #5d6f80;
+    --line: #dce4ec;
+    --accent: #1b6d8c;
+    --accent-dark: #145670;
+    --accent-soft: #e8f1f5;
+    --shadow: 0 1px 2px rgba(20, 48, 74, .05), 0 8px 24px rgba(20, 48, 74, .06);
+    --radius: 12px;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Segoe UI", "Rubik", "Assistant", "Heebo", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.8;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 56px 24px 80px;
+  }
+
+  /* ---------- כרטיס הכותרת ---------- */
+
+  .intro {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-top: 4px solid var(--accent);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 40px 40px 34px;
+  }
+
+  h1 {
+    margin: 0 0 12px;
+    font-size: 2.4rem;
+    font-weight: 700;
+    color: var(--heading);
+    letter-spacing: -0.01em;
+    line-height: 1.25;
+  }
+
+  .tagline {
+    margin: 0 0 24px;
+    font-size: 1.1rem;
+    color: var(--muted);
+    max-width: 60ch;
+  }
+
+  .badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .badges li {
+    background: var(--accent-soft);
+    color: var(--accent-dark);
+    border: 1px solid #cfe1ea;
+    border-radius: 6px;
+    padding: 3px 12px;
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+
+  /* ---------- מקטעים ---------- */
+
+  section {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 32px 40px 34px;
+    margin-top: 24px;
+  }
+
+  h2 {
+    margin: 0 0 20px;
+    padding-inline-start: 14px;
+    border-inline-start: 4px solid var(--accent);
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--heading);
+    line-height: 1.5;
+  }
+
+  p { margin: 0 0 16px; }
+
+  p:last-child { margin-bottom: 0; }
+
+  /* ---------- פרויקטים ---------- */
+
+  .projects {
+    display: grid;
+    gap: 16px;
+  }
+
+  .card {
+    background: #fafcfd;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 22px 24px;
+    transition: border-color .2s ease, background .2s ease;
+  }
+
+  .card:hover {
+    border-color: var(--accent);
+    background: #ffffff;
+  }
+
+  .card h3 {
+    margin: 0 0 4px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--heading);
+  }
+
+  .stack {
+    margin: 0 0 10px;
+    font-size: 0.8rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--accent-dark);
+    font-weight: 700;
+  }
+
+  .card p {
+    color: var(--muted);
+    margin-bottom: 14px;
+  }
+
+  .card a {
+    color: var(--accent-dark);
+    text-decoration: none;
+    font-size: 0.92rem;
+    font-weight: 600;
+    border-bottom: 1px solid #b9d4e0;
+    padding-bottom: 2px;
+  }
+
+  .card a:hover { border-bottom-color: var(--accent-dark); }
+
+  /* ---------- יצירת קשר ---------- */
+
+  .contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 12px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .contact a {
+    display: inline-block;
+    padding: 9px 22px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: #fafcfd;
+    color: var(--accent-dark);
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 600;
+    transition: border-color .2s ease, background .2s ease;
+  }
+
+  .contact a:hover {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+  }
+
+  a:focus-visible,
+  .contact a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+
+  footer {
+    margin-top: 32px;
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+
+  @media (max-width: 560px) {
+    .page { padding: 32px 16px 56px; }
+    .intro { padding: 28px 24px 24px; }
+    section { padding: 24px 24px 26px; }
+    h1 { font-size: 1.9rem; }
+    h2 { font-size: 1.15rem; }
+    body { font-size: 16px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="intro">
+    <h1>אוראל גיגי</h1>
+    <p class="tagline">
+      בוגר מדעי המחשב עם רקע באלקטרוניקה, שאוהב להבין איך מערכות עובדות לעומק
+      ולשלב בין תוכנה לחומרה.
+    </p>
+    <ul class="badges">
+      <li>Embedded Systems</li>
+      <li>Python</li>
+      <li>JavaScript</li>
+      <li>אלקטרוניקה</li>
+    </ul>
+  </header>
+
+  <section>
+    <h2>לימודים ותחומי עניין</h2>
+    <p>
+      סיימתי את התואר במדעי המחשב באוניברסיטת תל-חי בשנת 2026.
+    </p>
+    <p>
+      התחום שמעניין אותי במיוחד הוא מערכות משובצות (Embedded) — הנקודה שבה הקוד
+      פוגש את החומרה. שם הרקע שלי באלקטרוניקה והידע בתוכנה נפגשים, וצריך להבין
+      את המערכת מקצה לקצה: מהאות החשמלי ועד הלוגיקה שמנהלת אותו.
+    </p>
+  </section>
+
+  <section>
+    <h2>פרויקטים</h2>
+    <div class="projects">
+
+      <article class="card">
+        <h3>Chess League Analyzer</h3>
+        <p class="stack">Python</p>
+        <p>
+          ניתוח משחקי שחמט מהליגה הלאומית הישראלית: עיבוד נתונים ברמת הקבוצות,
+          ניתוח משחקים בודדים וחיזוי תוצאות של משחקים.
+        </p>
+        <a href="https://github.com/Orelgigi/chess-league-analyzer" target="_blank" rel="noopener">
+          לצפייה בקוד ב-GitHub ←
+        </a>
+      </article>
+
+      <article class="card">
+        <h3>אתר פוקימונים</h3>
+        <p class="stack">JavaScript</p>
+        <p>
+          אתר שמאפשר לצפות במידע על כל פוקימון, לנהל רשימת חברים, ליצור קרבות
+          ולשחק אחד מול השני.
+        </p>
+        <a href="https://github.com/Orelgigi/WEB" target="_blank" rel="noopener">
+          לצפייה בקוד ב-GitHub ←
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+  <section>
+    <h2>מה אני מחפש בקורס</h2>
+    <p>
+      אני רוצה לחזק כתיבת קוד מקצועית — קוד נקי, מסודר ובר-תחזוקה — כדי להיכנס
+      לעולם ה-Embedded בצורה מקצועית יותר.
+    </p>
+  </section>
+
+  <section>
+    <h2>יצירת קשר</h2>
+    <ul class="contact">
+      <li><a href="mailto:orelgigiy1@gmail.com">orelgigiy1@gmail.com</a></li>
+      <li><a href="https://www.linkedin.com/in/orel-gigi" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://github.com/Orelgigi" target="_blank" rel="noopener">GitHub</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    נבנה ב-HTML ו-CSS בלבד, בלי ספריות חיצוניות.
+  </footer>
+
+</div>
+</body>
+</html>
